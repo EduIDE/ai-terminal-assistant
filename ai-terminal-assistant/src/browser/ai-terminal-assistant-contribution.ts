@@ -100,7 +100,7 @@ export class AiTerminalAssistantContribution
                 rank: 500,
             },
             toggleCommandId: AI_TERMINAL_SUMMARY_TOGGLE_COMMAND_ID,
-            toggleKeybinding: 'ctrlcmd+shift+t',
+            toggleKeybinding: 'alt+shift+a',
         });
     }
 
@@ -212,7 +212,7 @@ export class AiTerminalAssistantContribution
         super.registerKeybindings(keybindings);
         keybindings.registerKeybinding({
             command: AiTerminalAssistantCommands.AI_TERMINAL_SUMMARY_COMMAND.id,
-            keybinding: 'ctrlcmd+e',
+            keybinding: 'alt+shift+e',
             when: `terminalFocus && ${ENABLE_AI_CONTEXT_KEY}`,
         });
     }
