@@ -3,23 +3,24 @@
   "name": "browser-app",
   "version": "0.0.0",
   "dependencies": {
-    "@theia/ai-core": "1.71.2",
-    "@theia/ai-openai": "1.71.2",
-    "@theia/core": "1.71.2",
-    "@theia/editor": "1.71.2",
-    "@theia/filesystem": "1.71.2",
-    "@theia/markers": "1.71.2",
-    "@theia/messages": "1.71.2",
-    "@theia/monaco": "1.71.2",
-    "@theia/navigator": "1.71.2",
-    "@theia/preferences": "1.71.2",
-    "@theia/process": "1.71.2",
-    "@theia/terminal": "1.71.2",
-    "@theia/workspace": "1.71.2",
+    "@theia/ai-core": "1.74.1",
+    "@theia/ai-openai": "1.74.1",
+    "@theia/core": "1.74.1",
+    "@theia/editor": "1.74.1",
+    "@theia/filesystem": "1.74.1",
+    "@theia/markers": "1.74.1",
+    "@theia/messages": "1.74.1",
+    "@theia/monaco": "1.74.1",
+    "@theia/navigator": "1.74.1",
+    "@theia/preferences": "1.74.1",
+    "@theia/process": "1.74.1",
+    "@theia/terminal": "1.74.1",
+    "@theia/workspace": "1.74.1",
     "@fangoling/ai-terminal-assistant": "file:../ai-terminal-assistant"
   },
   "devDependencies": {
-    "@theia/cli": "1.71.2"
+    "@theia/cli": "1.74.1",
+    "yargs": "^17.7.3"
   },
   "scripts": {
     "bundle": "npm run rebuild && theia build --mode development",
