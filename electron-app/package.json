@@ -15,12 +15,14 @@
     "@theia/preferences": "1.74.1",
     "@theia/process": "1.74.1",
     "@theia/terminal": "1.74.1",
-    "@theia/workspace": "1.74.1"
+    "@theia/workspace": "1.74.1",
+    "react": "^18.3.1",
+    "react-dom": "^18.3.1"
   },
   "devDependencies": {
     "@theia/cli": "1.74.1",
     "yargs": "^17.7.3",
-    "electron": "39.8.10"
+    "electron": "42.11.18"
   },
   "scripts": {
     "bundle": "npm run rebuild && theia build --mode development",

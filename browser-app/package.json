@@ -16,7 +16,9 @@
     "@theia/process": "1.74.1",
     "@theia/terminal": "1.74.1",
     "@theia/workspace": "1.74.1",
-    "@fangoling/ai-terminal-assistant": "file:../ai-terminal-assistant"
+    "@fangoling/ai-terminal-assistant": "file:../ai-terminal-assistant",
+    "react": "^18.3.1",
+    "react-dom": "^18.3.1"
   },
   "devDependencies": {
     "@theia/cli": "1.74.1",
