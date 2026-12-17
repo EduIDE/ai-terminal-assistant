@@ -5,16 +5,16 @@
   "dependencies": {
     "zod": "^3.23.8",
     "zod-to-json-schema": "^3.23.2",
-    "@theia/ai-core": "1.71.2",
-    "@theia/core": "1.71.2",
-    "@theia/debug": "1.71.2",
-    "@theia/file-search": "1.71.2",
-    "@theia/filesystem": "1.71.2",
-    "@theia/monaco": "1.71.2",
+    "@theia/ai-core": "1.74.1",
+    "@theia/core": "1.74.1",
+    "@theia/debug": "1.74.1",
+    "@theia/file-search": "1.74.1",
+    "@theia/filesystem": "1.74.1",
+    "@theia/monaco": "1.74.1",
     "@theia/monaco-editor-core": "1.108.201",
-    "@theia/task": "1.71.2",
-    "@theia/terminal": "1.71.2",
-    "@theia/workspace": "1.71.2"
+    "@theia/task": "1.74.1",
+    "@theia/terminal": "1.74.1",
+    "@theia/workspace": "1.74.1"
   },
   "publishConfig": {
     "access": "public"
@@ -43,6 +43,8 @@
     "watch": "tsc -w"
   },
   "devDependencies": {
+    "@types/react": "^18.3.0",
+    "@types/react-dom": "^18.3.0",
     "rimraf": "latest",
     "typescript": "~5.4.5"
   }
